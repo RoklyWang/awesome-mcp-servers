@@ -354,6 +354,7 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 > Access to research papers, genetic data, and specialized datasets.
 
 - <img src="https://cdn.simpleicons.org/arxiv/B31B1B" height="14"/> [ArXiv](https://github.com/blazickjp/arxiv-mcp-server) - Search ArXiv research papers
+- <img src="https://api.iconify.design/mdi:star-four-points.svg?color=%239C3B1F" height="14"/> [Auvylo](https://github.com/RoklyWang/auvylo-mcp) - Official remote MCP server for [Auvylo](https://auvylo.com) providing deterministic Four Pillars (BaZi / Saju), Swiss Ephemeris natal chart, and luck-cycle calculations via Streamable HTTP
 - <img src="https://api.iconify.design/mdi:dna.svg?color=%23E34234" height="14"/> [Ancestry](https://github.com/reeeeemo/ancestry-mcp) - Read .ged files and genetic data
 - <img src="https://probe.dev/favicon.ico" height="14"/> [Probe.dev](https://mcp.probe.dev) - Professional media analysis and validation MCP server with FFprobe, MediaInfo, and comprehensive reporting capabilities
 - <img src="https://cdn.simpleicons.org/apple/7ED957" height="14"/> [OpenNutrition](https://github.com/deadletterq/mcp-opennutrition) - Search 300,000+ foods, nutrition facts, and barcodes from the OpenNutrition database
